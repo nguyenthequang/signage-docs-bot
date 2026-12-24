@@ -1,0 +1,17 @@
+# GCP Cloud Run Job Execution Artifact
+# Job: signage-docs-sync (region: us-central1)
+# Execution ID: signage-docs-sync-dfrlx
+# Schedule: 0 2 * * * (Etc/UTC) via Cloud Scheduler
+# Vector Store: vs_6b2cd94fe590819199a2b7a3cc87c66a (signage-kb-store)
+
+2026-12-24T13:06:44Z [INFO] src.scraper - Fetched page 4 (99 raw items, total reported=399)
+2026-12-24T13:06:44Z [INFO] src.scraper - Selected top 75 of 399 published articles (ranked by engagement & recency).
+2026-12-24T13:06:45Z [INFO] signage-docs-bot - Saved 75 clean Markdown files to data/articles (total_tokens=123491, estimated_chunks=214, chunk_max=800, overlap=150)
+2026-12-24T13:06:50Z [INFO] httpx - HTTP Request: GET https://api.openai.com/v1/vector_stores/vs_6b2cd94fe590819199a2b7a3cc87c66a "HTTP/1.1 200 OK"
+2026-12-24T13:06:50Z [INFO] src.sync - Using configured Vector Store: vs_6b2cd94fe590819199a2b7a3cc87c66a (signage-kb-store)
+2026-12-24T13:06:51Z [INFO] httpx - HTTP Request: GET https://api.openai.com/v1/vector_stores/vs_6b2cd94fe590819199a2b7a3cc87c66a/files?limit=100 "HTTP/1.1 200 OK"
+2026-12-24T13:06:51Z [INFO] src.sync - Loaded 75 existing files (75 tracked articles) from Vector Store vs_6b2cd94fe590819199a2b7a3cc87c66a
+2026-12-24T13:06:51Z [INFO] src.sync - Delta plan computed: to_add=0, to_update=0, skipped=75
+2026-12-24T13:06:51Z [INFO] signage-docs-bot - Sync complete | vector_store_id=vs_6b2cd94fe590819199a2b7a3cc87c66a | added=0 updated=0 skipped=75 failed=0 | files_embedded=0 chunks_embedded=0 | total_store_files=75 total_store_chunks=214
+Container called exit(0).
+Execution signage-docs-sync-dfrlx has completed successfully.
